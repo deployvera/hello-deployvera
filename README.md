@@ -1,6 +1,6 @@
 # hello-deployvera
 
-A tiny Node.js app for trying [DeployVera](https://deployvera.com) deploys from Claude, Cursor or any MCP client through the [DeployVera MCP server](https://github.com/deployvera/deployvera-mcp).
+A tiny Node.js app for trying [DeployVera](https://deployvera.com/?utm_source=github&utm_medium=readme&utm_campaign=open-source&utm_content=hello-deployvera) deploys from Claude, Cursor or any MCP client through the [DeployVera MCP server](https://github.com/deployvera/deployvera-mcp).
 
 - `GET /` prints a greeting (set with the `GREETING` environment variable) and the deployed commit.
 - `GET /healthz` returns `{"status":"ok"}`.
